@@ -49,6 +49,13 @@ personal-ai-knowledge-assistant/
 
 ## Quickstart
 
+### Clone the Repository
+
+```bash
+git clone https://github.com/Ayandeep777/Personal-AI-Knowledge-Assistant.git
+cd Personal-AI-Knowledge-Assistant
+```
+
 ### 1. Backend (FastAPI + ChromaDB)
 
 ```bash
