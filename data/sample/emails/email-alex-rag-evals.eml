@@ -1,0 +1,18 @@
+From: Alex Rivera <alex.rivera@atlas.dev>
+To: You <you@atlas.dev>, Maya Chen <maya.chen@atlas.dev>
+Date: 2026-10-04
+Subject: RAG Eval Benchmark Results: Hybrid Search +18% Citation Recall
+
+Hey,
+
+I finished running our first retrieval benchmark across 60 personal-style queries (dates, budget conflicts, emails, and technical specs).
+
+Results:
+- Dense-only vector search: **71% citation recall** (missed exact IDs, dollar figures, and email headers).
+- Hybrid retrieval (vector + lexical BM25 fused with Reciprocal Rank Fusion): **89% citation recall** (+18 percentage points!).
+- Chunk overlap test: 15–20% overlap reduced truncated-sentence citations by 31%.
+
+Recommendation: Lock in hybrid RRF search and add a **golden evaluation set of 25–30 cross-source questions** into CI before the **October 25** beta launch.
+
+Cheers,
+Alex

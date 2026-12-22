@@ -1,0 +1,17 @@
+From: Maya Chen <maya.chen@atlas.dev>
+To: You <you@atlas.dev>
+Date: 2026-10-03
+Subject: Atlas v2 Beta Launch Date Update — Oct 25?
+
+Hey team,
+
+Quick update after syncing with leadership this morning: we should push the **Atlas v2 beta launch** from **October 18** to **October 25, 2026**.
+
+Two blockers came up:
+1. QA needs an extra week to verify **citation accuracy** and **PII redaction** rules from the architecture spec.
+2. Leadership won't greenlight rollout until **vector search p95 latency is under 150ms** (our latest standup notes showed 420ms).
+
+Let's confirm the new October 25 target during Monday's triage and make sure Alex's golden evaluation set is integrated before release.
+
+Best,
+Maya

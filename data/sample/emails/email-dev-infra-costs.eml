@@ -1,0 +1,20 @@
+From: Dev Patel <dev.patel@atlas.dev>
+To: You <you@atlas.dev>, Maya Chen <maya.chen@atlas.dev>
+Date: 2026-10-04
+Subject: ALERT: Projected Q4 Atlas AI & Infra Spend ($23,000 vs $18,000 Cap)
+
+Hi both,
+
+I pulled the latest usage projections from our staging and load-test runs. At current rates, managed LLM and embedding API calls will hit **$23,000 for Q4** — which is **$5,000 over the $18,000 cloud/infra cap** in the Q4 Budget Memo (a 27.8% overrun).
+
+The main driver is re-embedding unchanged documents on every pipeline run plus dense-only LLM re-ranking during tests.
+
+Recommended fixes before October 25:
+- Enable SHA-256 content-hash caching so unchanged chunks are never re-embedded.
+- Default dev/test environments to our **local hybrid mode** instead of paid API calls.
+- Cap prompt context chunks at top-6 per query.
+
+With these changes, we estimate bringing Q4 spend back down to **~$14,200**.
+
+Thanks,
+Dev
